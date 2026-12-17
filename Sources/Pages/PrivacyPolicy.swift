@@ -93,7 +93,7 @@ struct PrivacyPolicy: StaticPage {
             .foregroundStyle(.light)
             .margin(.top, 10)
 
-        Text("Game data shared in the gallery may be used by the developer to further improve this app and other projects. This includes data like flightpaths and track models, without any connection to any player profile.")
+        Text("Game data shared in the gallery may be used by the developer to further improve this app and other projects. This includes data like flightpaths, drone movements and track models, without any connection to any player profile.")
             .foregroundStyle(.light)
             .margin(.top, 10)
 
@@ -222,7 +222,7 @@ struct PrivacyPolicy: StaticPage {
             .foregroundStyle(.light)
             .margin(.top, 10)
 
-        Text("In der Galerie geteilte Spieldaten können vom Entwickler genutzt werden, um diese App und andere Projekte weiter zu verbessern. Dazu gehören Daten wie Flugbahnen und Track-Modelle, ohne jeden Bezug zu einem Spielerprofil.")
+        Text("In der Galerie geteilte Spieldaten können vom Entwickler genutzt werden, um diese App und andere Projekte weiter zu verbessern. Dazu gehören Daten wie Flugbahnen, Drohnenbewegungen und Track-Modelle, ohne jeden Bezug zu einem Spielerprofil.")
             .foregroundStyle(.light)
             .margin(.top, 10)
 
