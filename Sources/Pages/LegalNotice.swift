@@ -13,7 +13,7 @@ struct LegalNotice: StaticPage {
                 .foregroundStyle(AppInfo.accent)
                 .margin(.top, 30)
 
-            Emphasis("Because this is only required in Germany, the following legal notice is only provided in German.")
+            Emphasis("Because this legal notice is only required in Germany, the following legal notice is only provided in German.")
                 .foregroundStyle(AppInfo.muted)
 
             Text("Angaben gemäß § 5 DDG")
