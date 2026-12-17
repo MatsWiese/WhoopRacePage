@@ -30,7 +30,7 @@ enum AppInfo {
     static let trailerYouTubeID = ""
 
     /// Same address as `WhoopRaceSupport.email` in the app.
-    static let supportEmail = "mats.wiese@icloud.com"
+    static let supportEmail = "wiesmann@matswiese.app"
 
     // Colours taken from the app icon.
     static let accent = "#ffab01"
