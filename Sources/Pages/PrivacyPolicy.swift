@@ -41,7 +41,7 @@ struct PrivacyPolicy: StaticPage {
             .foregroundStyle(AppInfo.accent)
             .margin(.top, 30)
 
-        Emphasis("last updated: Nov 14th, 2026")
+        Emphasis("last updated: Dec 17th, 2026")
             .foregroundStyle(AppInfo.muted)
 
         Text("Who is responsible")
@@ -90,6 +90,10 @@ struct PrivacyPolicy: StaticPage {
             .margin(.top, 10)
 
         Text("When you publish a track, submit a time to a leaderboard or fly a challenge, the following is stored in the app's public CloudKit database at Apple and is visible to other players: the track with its name, description, tags and preview image, your times, the recordings of your runs (ghosts), and your pilot name. If you are signed in to Game Center, your Game Center nickname is used as your pilot name; otherwise a generic name such as 'Pilot 1234' is shown.")
+            .foregroundStyle(.light)
+            .margin(.top, 10)
+
+        Text("Game data shared in the gallery may be used by the developer to further improve this app and other projects. This includes data like flightpaths and track models, without any connection to any player profile.")
             .foregroundStyle(.light)
             .margin(.top, 10)
 
@@ -166,7 +170,7 @@ struct PrivacyPolicy: StaticPage {
             .foregroundStyle(AppInfo.accent)
             .margin(.top, 30)
 
-        Emphasis("zuletzt aktualisiert: 14. November 2026")
+        Emphasis("zuletzt aktualisiert: 17. Dezember 2026")
             .foregroundStyle(AppInfo.muted)
 
         Text("Verantwortlicher")
@@ -215,6 +219,10 @@ struct PrivacyPolicy: StaticPage {
             .margin(.top, 10)
 
         Text("Wenn du einen Track veröffentlichst, eine Zeit in eine Bestenliste einträgst oder eine Challenge fliegst, wird Folgendes in der öffentlichen CloudKit-Datenbank der App bei Apple gespeichert und ist für andere Spieler sichtbar: der Track mit Name, Beschreibung, Tags und Vorschaubild, deine Zeiten, die Aufzeichnungen deiner Läufe (Ghosts) und dein Pilotenname. Bist du im Game Center angemeldet, wird dein Game-Center-Spitzname als Pilotenname verwendet, sonst ein allgemeiner Name wie \"Pilot 1234\".")
+            .foregroundStyle(.light)
+            .margin(.top, 10)
+
+        Text("In der Galerie geteilte Spieldaten können vom Entwickler genutzt werden, um diese App und andere Projekte weiter zu verbessern. Dazu gehören Daten wie Flugbahnen und Track-Modelle, ohne jeden Bezug zu einem Spielerprofil.")
             .foregroundStyle(.light)
             .margin(.top, 10)
 
