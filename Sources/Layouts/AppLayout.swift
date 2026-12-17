@@ -8,7 +8,7 @@ struct DarkPageBackground: Style {
 }
 
 /// Layout for the WhoopRace app site (the app page at the subdomain root and its
-/// sub-pages: Privacy Policy, Legal Notice, What's New). The left-side brand
+/// sub-pages: Privacy Policy, Impressum, What's New). The left-side brand
 /// button leads to `logoTarget`, which the page sets: the app's main page links
 /// to the portfolio home on matswiese.app, while its sub-pages use "/" (back up
 /// to the app page at this subdomain's root).
@@ -25,7 +25,7 @@ struct AppLayout: Layout {
         Body {
             NavigationBar {
                 Link("Privacy Policy", target: "/privacypolicy")
-                Link("Legal Notice", target: "/legalnotice")
+                Link("Impressum", target: "/legalnotice")
                 Link("What's New", target: "/changelog")
             } logo: {
                 Link(target: logoTarget) {
@@ -66,7 +66,7 @@ struct AppLayout: Layout {
                     HStack(alignment: .center, spacing: 30) {
                         Link("Privacy Policy", target: "/privacypolicy")
                             .foregroundStyle(AppInfo.muted)
-                        Link("Legal Notice", target: "/legalnotice")
+                        Link("Impressum", target: "/legalnotice")
                             .foregroundStyle(AppInfo.muted)
                         Link("What's New", target: "/changelog")
                             .foregroundStyle(AppInfo.muted)
